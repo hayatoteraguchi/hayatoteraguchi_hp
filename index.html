@@ -5,72 +5,96 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hayato Teraguchi — 寺口隼人 | Artist</title>
 <meta name="description" content="アーティスト 寺口隼人（Hayato Teraguchi）のポートフォリオ。ライブペインティング、オリジナル作品、Tシャツなどのグッズ、ホテル展示のサイン制作。OSAKA ART MARKET に出展。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Archivo:ital,wght@0,400;0,700;0,900;1,900&family=Space+Mono:wght@400;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site-header">
-  <a class="brand" href="#top">HAYATO TERAGUCHI</a>
-  <nav>
+  <a class="brand" href="#top">HAYATO<br>TERAGUCHI</a>
+  <nav aria-label="メインナビゲーション">
     <a href="#about">About</a>
     <a href="#works">Works</a>
     <a href="#exhibitions">Exhibitions</a>
     <a href="#shop">Shop</a>
     <a href="#contact">Contact</a>
   </nav>
+  <p class="header-tag" aria-hidden="true">EST. LIVE / PAINT / NOW</p>
 </header>
 
 <main id="top">
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-strip" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-    <p class="hero-kicker">Artist — Live Painting</p>
-    <h1>HAYATO<br>TERAGUCHI</h1>
-    <p class="hero-name-ja">寺口隼人</p>
+    <p class="hero-kicker"><span>Artist</span> — Live Painting — <span class="kicker-pink">目の前で、絵が生まれる</span></p>
+    <div class="hero-type" aria-label="Hayato Teraguchi 寺口隼人">
+      <span class="hero-line hero-line-outline" aria-hidden="true">HAYATO</span>
+      <span class="hero-line hero-line-solid">TERA<span class="hero-guchi">GUCHI</span></span>
+      <span class="hero-ja" aria-hidden="true">寺口隼人</span>
+      <span class="sticker sticker-live" aria-hidden="true">LIVE!<br>PAINTING</span>
+      <span class="sticker sticker-90s" aria-hidden="true">90s<br>ALT.</span>
+    </div>
     <p class="hero-lead">目の前で、絵が生まれる瞬間を。<br>ライブペインティングを中心に、オリジナル作品やグッズ、サイン制作を行うアーティスト。</p>
     <p class="hero-links">
-      <a class="btn" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">Instagram @hayatoteraguchi</a>
-      <a class="btn btn-outline" href="https://hayatoart.official.ec" target="_blank" rel="noopener">BASE Shop</a>
+      <a class="btn btn-ink" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">Instagram @hayatoteraguchi</a>
+      <a class="btn btn-pink" href="https://hayatoart.official.ec" target="_blank" rel="noopener">BASE Shop →</a>
     </p>
+    <p class="hero-scrawl" aria-hidden="true">paint it loud — 描いて、描いて、描きまくれ。</p>
   </section>
 
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <span>LIVE PAINTING ★ OSAKA ART MARKET ★ HAYATO TERAGUCHI ★ 寺口隼人 ★ LIVE PAINTING ★ OSAKA ART MARKET ★ HAYATO TERAGUCHI ★ 寺口隼人 ★&nbsp;</span>
+    <span>LIVE PAINTING ★ OSAKA ART MARKET ★ HAYATO TERAGUCHI ★ 寺口隼人 ★ LIVE PAINTING ★ OSAKA ART MARKET ★ HAYATO TERAGUCHI ★ 寺口隼人 ★&nbsp;</span>
+  </div>
+
   <!-- About -->
-  <section id="about" class="section">
-    <h2>About</h2>
-    <p class="section-en">ABOUT THE ARTIST</p>
-    <p>寺口隼人（Hayato Teraguchi）は、ライブペインティングを中心に活動するアーティスト。会場でその場の空気を受けとめながら描き上げるライブペインティングをはじめ、オリジナル作品の制作・販売、Tシャツなどのグッズ展開、ホテル展示のサイン制作など、幅広く活動している。</p>
-    <p>作品や活動の最新情報は、Instagram で随時発信している。</p>
+  <section id="about" class="section section-about">
+    <p class="section-no" aria-hidden="true">01 / WHO</p>
+    <h2><span class="h2-big">About</span> <span class="h2-ja">寺口隼人とは</span></h2>
+    <p class="section-en">ABOUT THE ARTIST — アーティストについて</p>
+    <div class="about-body">
+      <p>寺口隼人（Hayato Teraguchi）は、ライブペインティングを中心に活動するアーティスト。会場でその場の空気を受けとめながら描き上げるライブペインティングをはじめ、オリジナル作品の制作・販売、Tシャツなどのグッズ展開、ホテル展示のサイン制作など、幅広く活動している。</p>
+      <p>作品や活動の最新情報は、Instagram で随時発信している。</p>
+    </div>
     <ul class="tags">
-      <li>ライブペインティング</li>
-      <li>オリジナル作品</li>
-      <li>Tシャツ・グッズ</li>
-      <li>サイン制作</li>
+      <li class="tag-red">ライブペインティング</li>
+      <li class="tag-blue">オリジナル作品</li>
+      <li class="tag-yellow">Tシャツ・グッズ</li>
+      <li class="tag-green">サイン制作</li>
     </ul>
+    <p class="margin-note" aria-hidden="true">* 描く場所が、作品の一部になる。</p>
   </section>
 
   <!-- Works -->
-  <section id="works" class="section section-dark">
-    <h2>Works</h2>
-    <p class="section-en">LIVE PAINTING / WORKS</p>
+  <section id="works" class="section section-dark section-works">
+    <p class="section-no" aria-hidden="true">02 / WHAT</p>
+    <h2><span class="h2-big">Works</span></h2>
+    <p class="section-en">LIVE PAINTING / WORKS — やっていること</p>
     <div class="cards">
-      <article class="card">
-        <div class="card-block block-red" aria-hidden="true"></div>
+      <article class="card card-red">
+        <p class="card-no" aria-hidden="true">01</p>
+        <div class="card-block" aria-hidden="true"><span>LIVE</span></div>
         <h3>ライブペインティング</h3>
         <p>音楽や会場の熱気とともに、その場でしか生まれない一枚を描き上げる。OSAKA ART MARKET でもライブペインティングを披露。</p>
       </article>
-      <article class="card">
-        <div class="card-block block-blue" aria-hidden="true"></div>
+      <article class="card card-blue">
+        <p class="card-no" aria-hidden="true">02</p>
+        <div class="card-block" aria-hidden="true"><span>ORIGINAL</span></div>
         <h3>オリジナル作品</h3>
         <p>キャンバス作品を中心としたオリジナルアートを制作・販売。展示会場での即売や、オンラインショップでの販売を行う。</p>
       </article>
-      <article class="card">
-        <div class="card-block block-yellow" aria-hidden="true"></div>
+      <article class="card card-yellow">
+        <p class="card-no" aria-hidden="true">03</p>
+        <div class="card-block" aria-hidden="true"><span>GOODS</span></div>
         <h3>Tシャツ・グッズ</h3>
         <p>アートワークをあしらったTシャツなどのグッズを展開。身につけるアートとして、日常に作品を届ける。</p>
       </article>
-      <article class="card">
-        <div class="card-block block-green" aria-hidden="true"></div>
+      <article class="card card-green">
+        <p class="card-no" aria-hidden="true">04</p>
+        <div class="card-block" aria-hidden="true"><span>SIGN</span></div>
         <h3>サイン制作</h3>
         <p>ホテル展示をはじめとする空間に合わせたサイン制作。場所の個性を引き立てる、描き下ろしのサインを手がける。</p>
       </article>
@@ -79,28 +103,29 @@
   </section>
 
   <!-- Exhibitions -->
-  <section id="exhibitions" class="section">
-    <h2>Exhibitions</h2>
-    <p class="section-en">EXHIBITIONS</p>
+  <section id="exhibitions" class="section section-exhibitions">
+    <p class="section-no" aria-hidden="true">03 / WHERE</p>
+    <h2><span class="h2-big">Exhibi—</span><span class="h2-big h2-tilt">tions</span></h2>
+    <p class="section-en">EXHIBITIONS — 展示・出展</p>
 
     <article class="exhibition">
-      <p class="exhibition-status">出展予定</p>
-      <h3>OSAKA ART MARKET 2027</h3>
+      <p class="exhibition-status">出展予定 / COMING UP</p>
+      <h3>OSAKA<br>ART MARKET <span class="year">2027</span></h3>
       <dl>
         <dt>設営・搬入</dt>
-        <dd>2027年1月12日（火）10:00〜20:00</dd>
+        <dd><strong>2027年1月12日（火）10:00〜20:00</strong></dd>
         <dt>搬出</dt>
-        <dd>2027年1月18日（月）17:00〜</dd>
+        <dd><strong>2027年1月18日（月）17:00〜</strong></dd>
         <dt>搬入について</dt>
         <dd>吉本本館からチャーター便で阪神百貨店へ搬入</dd>
         <dt>運営</dt>
         <dd>アトリエ三月</dd>
       </dl>
-      <p><a href="https://osaka-art-market.com/" target="_blank" rel="noopener">OSAKA ART MARKET 公式サイト</a></p>
+      <p><a class="link-arrow" href="https://osaka-art-market.com/" target="_blank" rel="noopener">OSAKA ART MARKET 公式サイト →</a></p>
     </article>
 
-    <article class="exhibition">
-      <p class="exhibition-status">出展</p>
+    <article class="exhibition exhibition-past">
+      <p class="exhibition-status">出展 / DONE</p>
       <h3>OSAKA ART MARKET 2026</h3>
       <p>ライブペインティングで出展。</p>
     </article>
@@ -109,35 +134,41 @@
   </section>
 
   <!-- Shop -->
-  <section id="shop" class="section section-dark">
-    <h2>Shop</h2>
-    <p class="section-en">ONLINE SHOP</p>
+  <section id="shop" class="section section-dark section-shop">
+    <p class="section-no" aria-hidden="true">04 / BUY</p>
+    <h2><span class="h2-big">Shop</span> <span class="h2-stamp" aria-hidden="true">OPEN!</span></h2>
+    <p class="section-en">ONLINE SHOP — オンラインショップ</p>
     <p>オリジナル作品やTシャツなどのグッズは、BASE のオンラインショップで販売しています。</p>
-    <p class="shop-name">Hayato Teraguchi Art Works</p>
-    <p><a class="btn" href="https://hayatoart.official.ec" target="_blank" rel="noopener">ショップを見る（BASE）</a></p>
+    <p class="shop-name">Hayato Teraguchi<br>Art Works</p>
+    <p><a class="btn btn-yellow" href="https://hayatoart.official.ec" target="_blank" rel="noopener">ショップを見る（BASE） →</a></p>
+    <p class="margin-note margin-note-light" aria-hidden="true">* Tシャツ、グッズ、オリジナル作品。</p>
   </section>
 
   <!-- Instagram -->
-  <section id="instagram" class="section">
-    <h2>Instagram</h2>
-    <p class="section-en">FOLLOW</p>
+  <section id="instagram" class="section section-instagram">
+    <p class="section-no" aria-hidden="true">05 / FOLLOW</p>
+    <h2><span class="h2-big">Insta—</span><span class="h2-big h2-tilt">gram</span></h2>
+    <p class="section-en">FOLLOW — フォローする</p>
     <p>制作の様子や展示のお知らせは、Instagram で発信しています。</p>
-    <p><a class="btn" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">@hayatoteraguchi をフォロー</a></p>
+    <p><a class="btn btn-ink" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">@hayatoteraguchi をフォロー</a></p>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <p class="section-en">CONTACT</p>
+  <section id="contact" class="section section-contact">
+    <p class="section-no" aria-hidden="true">06 / TALK</p>
+    <h2><span class="h2-big">Contact</span></h2>
+    <p class="section-en">CONTACT — 連絡する</p>
     <p>お問い合わせ・展示やライブペインティングのご依頼は、Instagram のメッセージからお願いします。</p>
-    <p><a class="btn" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">Instagram で連絡する</a></p>
+    <p><a class="btn btn-pink" href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">Instagram で連絡する →</a></p>
   </section>
 
 </main>
 
 <footer>
+  <p class="footer-big" aria-hidden="true">HAYATO TERAGUCHI</p>
   <p>© 2026 Hayato Teraguchi — 寺口隼人</p>
   <p><a href="https://www.instagram.com/hayatoteraguchi/" target="_blank" rel="noopener">Instagram</a> · <a href="https://hayatoart.official.ec" target="_blank" rel="noopener">BASE Shop</a></p>
+  <p class="footer-note">90s ALT. / LIVE PAINTING / OSAKA</p>
 </footer>
 
 </body>
